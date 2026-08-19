@@ -7,13 +7,14 @@ La aplicación reúne diferentes ejercicios y funcionalidades desarrolladas dura
 ### 🏠 Inicio
 Pantalla principal de la aplicación desde donde se puede acceder a las diferentes funcionalidades.
 
+
 ### 🔢 Mi contador
 Contador interactivo que permite:
-
 - Aumentar el contador.
 - Disminuir el contador.
 - Reiniciar el contador.
 - Mostrar "Click" o "Clicks" dependiendo del valor.
+
 
 ### 🦸 Superhéroes
 Lista de superhéroes que permite seleccionar un personaje para consultar su información.
@@ -23,8 +24,10 @@ Cada superhéroe cuenta con:
 - Poderes y habilidades.
 - Descripción.
 
+
 ### 👤 Mi perfil
 Pantalla de perfil personal con fotografía, nombre y una breve descripción autobiográfica.
+
 
 ---
 ## 🛠️ Tecnologías utilizadas
@@ -33,8 +36,10 @@ Pantalla de perfil personal con fotografía, nombre y una breve descripción aut
 - **Material Design**
 - **Visual Studio Code**
 
+
 ---
 ## 📂 Estructura del proyecto
+```text
 lib/
 ├── main.dart
 └── screens/
